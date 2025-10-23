@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Stewart",
+    "age": 27,
+    "address": {
+        "street": "John Inlet",
+        "city": "East Nathanton",
+        "state": "Kentucky",
+        "zip": "18460"
+    },
+    "contact": {
+        "phone": "(319)670-3073",
+        "servicePhone": "800540951"
+    },
+    "birthday": "1998-23-04",
+    "ip": "125.92.249.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything really much skin several require group. Lot local much seven oil large first. Company account eight least happy write.",
+        "bio": "Explain program agent region read agree into. Decade sound read. Others there especially.\nChance it hear note whole data. Town magazine contain administration summer."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
