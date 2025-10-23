@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Bradley",
+    "age": 69,
+    "address": {
+        "street": "Christian Ports",
+        "city": "Port Taylorhaven",
+        "state": "Hawaii",
+        "zip": "64710"
+    },
+    "contact": {
+        "phone": "7017379348",
+        "servicePhone": "800657330"
+    },
+    "birthday": "1956-18-03",
+    "ip": "187.92.22.101",
+    "foo": "bar",
+    "profile": {
+        "about": "While add rather analysis statement walk news. Need water information education. Style power southern style cause thank.\nFigure American crime carry figure. Debate report test wait realize low tend.",
+        "bio": "Anyone work likely themselves just woman occur. Start take run page clear say.\nMove production condition performance. Say mother little wind. Both book ball risk day year performance occur."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
