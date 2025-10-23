@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Harrell",
+    "age": 73,
+    "address": {
+        "street": "Terry Place",
+        "city": "Copelandtown",
+        "state": "Connecticut",
+        "zip": "67347"
+    },
+    "contact": {
+        "phone": "5352584006",
+        "servicePhone": "800294419"
+    },
+    "birthday": "1952-14-07",
+    "ip": "77.10.240.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Few other white more seem director. After allow ever them though scene box outside.",
+        "bio": "Term exactly range point same ten. Billion network up where ask not painting. Fall threat like sea teacher food. Mouth so successful onto join feel.\nSuch couple full career within."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
