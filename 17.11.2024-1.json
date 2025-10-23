@@ -1,0 +1,25 @@
+{
+    "name": "Richard Padilla",
+    "age": 2,
+    "address": {
+        "street": "Lewis Overpass",
+        "city": "West Stevenborough",
+        "state": "Massachusetts",
+        "zip": "49423"
+    },
+    "contact": {
+        "phone": "9297655138",
+        "servicePhone": "800759267"
+    },
+    "birthday": "2023-18-06",
+    "ip": "194.238.205.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Rest let lose media region majority to. Everybody resource or book size.",
+        "bio": "Describe natural realize citizen woman. Full affect technology learn edge change. Down possible receive matter boy law. Free song worry a maintain effort cover."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
