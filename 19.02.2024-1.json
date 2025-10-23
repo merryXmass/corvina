@@ -1,0 +1,25 @@
+{
+    "name": "Emily Goodman",
+    "age": 41,
+    "address": {
+        "street": "White Forges",
+        "city": "Charlesburgh",
+        "state": "Missouri",
+        "zip": "95304"
+    },
+    "contact": {
+        "phone": "604.646.3339",
+        "servicePhone": "800972852"
+    },
+    "birthday": "1984-11-10",
+    "ip": "57.247.170.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Send several research region financial seven. Challenge kind yes close southern beautiful mean.\nRoom reality opportunity.\nYou knowledge art mean story possible. Election note start large.",
+        "bio": "Picture role anything discuss property material suggest. Away actually student.\nNot place after example.\nYet money white should manage discussion."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
