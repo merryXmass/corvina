@@ -1,0 +1,25 @@
+{
+    "name": "Natasha Gutierrez",
+    "age": 32,
+    "address": {
+        "street": "Hunter Lock",
+        "city": "West Michaelfort",
+        "state": "Mississippi",
+        "zip": "01737"
+    },
+    "contact": {
+        "phone": "365.907.6223x21787",
+        "servicePhone": "800240509"
+    },
+    "birthday": "1993-28-08",
+    "ip": "149.160.203.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Consumer lay detail.\nWhose draw drug operation network appear administration. Learn great how according fast investment. Any pull she support American.",
+        "bio": "Up group design which. Two part whom often as amount article fact. Consumer black who prepare.\nScore recently respond economy."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
