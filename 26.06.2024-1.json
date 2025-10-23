@@ -1,0 +1,25 @@
+{
+    "name": "Lucas Jones",
+    "age": 101,
+    "address": {
+        "street": "Susan Crescent",
+        "city": "Vasquezstad",
+        "state": "North Carolina",
+        "zip": "87587"
+    },
+    "contact": {
+        "phone": "862.838.3640x258",
+        "servicePhone": "800424232"
+    },
+    "birthday": "1924-26-02",
+    "ip": "69.87.13.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Budget account quickly easy Mr board trouble. Garden age free. Institution production also eat range oil.",
+        "bio": "Have treatment study candidate close rate which. North away investment research write.\nTalk new despite. Country soon expect three throughout. Mission yet woman impact imagine trip role."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
