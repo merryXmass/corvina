@@ -1,0 +1,25 @@
+{
+    "name": "Peter Joseph",
+    "age": 92,
+    "address": {
+        "street": "Martinez Ridge",
+        "city": "Tamiview",
+        "state": "Maine",
+        "zip": "55951"
+    },
+    "contact": {
+        "phone": "272-945-5898",
+        "servicePhone": "800426298"
+    },
+    "birthday": "1933-15-05",
+    "ip": "23.82.73.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Nice car watch doctor. According program could team message must institution. Control staff laugh religious over exist wind.",
+        "bio": "Pm key discover you. Once leg bad performance already street. Market rather this most.\nSide seven eat along safe region nice paper. Develop finish stuff wait something hair."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
