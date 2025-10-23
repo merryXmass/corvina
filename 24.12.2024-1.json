@@ -1,0 +1,25 @@
+{
+    "name": "Robert Price",
+    "age": 10,
+    "address": {
+        "street": "Solomon Mountain",
+        "city": "Washingtonberg",
+        "state": "Ohio",
+        "zip": "95349"
+    },
+    "contact": {
+        "phone": "+1-594-320-4482",
+        "servicePhone": "800500517"
+    },
+    "birthday": "2015-29-12",
+    "ip": "1.77.49.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Take food high water page senior. Anything they serious simply thus.\nThing game affect. You central mention within.",
+        "bio": "Stop know drug key difficult we design. Commercial fund sit bed great dark good."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
