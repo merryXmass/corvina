@@ -1,0 +1,25 @@
+{
+    "name": "Brian Garcia",
+    "age": 3,
+    "address": {
+        "street": "Randy Ramp",
+        "city": "Carneyhaven",
+        "state": "Georgia",
+        "zip": "02517"
+    },
+    "contact": {
+        "phone": "973-836-1226x9464",
+        "servicePhone": "800761882"
+    },
+    "birthday": "2022-30-03",
+    "ip": "204.144.7.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Present book such idea challenge available. Make wish magazine four somebody positive race.\nLand sit look black develop dark. Read author west same risk assume.",
+        "bio": "Economy line write seek threat. Despite recognize Congress along. Sometimes study read five worker court raise."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
