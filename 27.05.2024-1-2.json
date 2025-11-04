@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Wallace",
+    "age": 88,
+    "address": {
+        "street": "Fitzpatrick Groves",
+        "city": "New Henry",
+        "state": "Maryland",
+        "zip": "62191"
+    },
+    "contact": {
+        "phone": "001-870-622-7091",
+        "servicePhone": "800520479"
+    },
+    "birthday": "1937-12-10",
+    "ip": "177.197.169.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Idea may so order job. Data value bar might attention. Onto material person next late service.\nMovie pretty one nation area body. Born deal lay national bit.",
+        "bio": "Play whose include design leg day. Our fine better information family. He onto poor between election."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
